@@ -73,3 +73,4 @@ Prototype client existant : `../upjunooV2/ui_code/` (Expo, teal `#247f8d`).
 ## Handoff agent / équipe
 
 **Document principal pour démarrer et terminer le projet :** [`docs/MISE_EN_ACTION.md`](docs/MISE_EN_ACTION.md)
+"# upjunno-v2" 
