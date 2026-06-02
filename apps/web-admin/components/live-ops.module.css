@@ -1,0 +1,252 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.refreshBtn {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.kpiRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.kpiCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kpiCard.teal {
+  border-left: 3px solid var(--teal);
+}
+
+.kpiCard.gold {
+  border-left: 3px solid var(--gold);
+}
+
+.kpiCard.warning {
+  border-left: 3px solid var(--warning);
+}
+
+.kpiLabel {
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.kpiValue {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 16px;
+  min-height: 520px;
+}
+
+.mapPanel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.mapHeader {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.badgeLive {
+  color: var(--success);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.mapCanvas {
+  flex: 1;
+  position: relative;
+  background: linear-gradient(180deg, #0a0e12 0%, #121820 100%);
+  min-height: 460px;
+}
+
+.mapGrid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.driverDotOnline,
+.driverDotRide,
+.rideDot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.driverDotOnline {
+  background: var(--gold);
+  box-shadow: 0 0 12px rgba(248, 187, 16, 0.6);
+}
+
+.driverDotRide {
+  background: var(--teal);
+  box-shadow: 0 0 10px rgba(36, 127, 141, 0.5);
+}
+
+.rideDot {
+  background: var(--error);
+  width: 10px;
+  height: 10px;
+}
+
+.drawer {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.drawerTitle {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.rideCard {
+  background: #0f1419;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.rideMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tier {
+  font-size: 11px;
+  background: rgba(36, 127, 141, 0.2);
+  color: var(--teal);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.rideStatus {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 6px 0 10px;
+}
+
+.rideActions {
+  display: flex;
+  gap: 8px;
+}
+
+.btnPrimary {
+  flex: 1;
+  background: var(--teal);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btnGhost {
+  flex: 1;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.driverRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.driverSub {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.statusOnline {
+  font-size: 11px;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.statusRide {
+  font-size: 11px;
+  color: var(--teal);
+  text-transform: uppercase;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kpiRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

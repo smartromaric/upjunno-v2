@@ -1,0 +1,31 @@
+:root {
+  --bg: #0f1419;
+  --sidebar: #0a0e12;
+  --card: #151b22;
+  --border: #1e2832;
+  --text: #e8edf2;
+  --muted: #8b9aab;
+  --teal: #247f8d;
+  --gold: #f8bb10;
+  --success: #12b76a;
+  --warning: #f79009;
+  --error: #f04438;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

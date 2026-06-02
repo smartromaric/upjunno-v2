@@ -1,0 +1,100 @@
+.page {
+  padding: 24px 28px;
+  color: var(--text, #e8edf2);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+
+.muted {
+  color: var(--muted, #8b9aab);
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.select {
+  background: var(--card, #151b22);
+  border: 1px solid var(--border, #1e2832);
+  color: var(--text, #e8edf2);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.btnRefresh {
+  background: var(--accent, #247f8d);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border, #1e2832);
+}
+
+.table th {
+  color: var(--muted, #8b9aab);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.mono {
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+}
+
+.link {
+  color: var(--accent, #247f8d);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btnOk {
+  background: #12b76a;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btnKo {
+  background: transparent;
+  color: #f04438;
+  border: 1px solid #f04438;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.badgeOk {
+  color: #12b76a;
+}
+
+.badgeWarn {
+  color: #f79009;
+}

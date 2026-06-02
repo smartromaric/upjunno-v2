@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "UPJUNOO Driver",
+    "slug": "upjunoo-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "upjunooprodriver",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Position requise pour recevoir des courses à proximité."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": ["expo-router", "expo-location", "expo-secure-store"]
+  }
+}
